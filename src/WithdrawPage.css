@@ -1,0 +1,86 @@
+.withdraw-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.withdraw-title {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 10px;
+}
+
+.withdraw-amount {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0;
+  color: #333;
+}
+
+.withdraw-fees {
+  font-size: 13px;
+  color: #1976d2; /* blue */
+  margin: 5px 0;
+}
+
+.withdraw-min {
+  font-size: 14px;
+  color: #2e7d32; /* green */
+  margin: 5px 0 20px;
+}
+
+.withdraw-field {
+  text-align: left;
+  margin: 15px 0;
+}
+
+.withdraw-field label {
+  font-size: 12px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.withdraw-field input {
+  width: 100%;
+  border: none;                 /* remove box */
+  border-bottom: 1.5px solid #ccc;  /* underline */
+  outline: none;
+  padding: 5px 0;
+  font-size: 14px;
+  background: transparent;      /* no background */
+}
+
+.withdraw-field input:focus {
+  border-bottom: 1.5px solid #1976d2; /* blue underline on focus */
+}
+
+.withdraw-field input.is-green {
+  border-bottom: 1.5px solid #2e7d32; /* green underline */
+}
+
+.withdraw-note {
+  font-size: 13px;
+  color: #666;
+  margin: 10px 0 20px;
+}
+
+.withdraw-note a {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.withdraw-btn {
+  width: 160px;
+  background: linear-gradient(to right, #e53935, #d32f2f);
+  border: none;
+  padding: 10px 0;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.withdraw-btn i {
+  margin-right: 6px;
+}

@@ -1,0 +1,82 @@
+.deposit-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.deposit-title {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.deposit-amount {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin: 5px 0;
+}
+
+.deposit-minimum {
+  font-size: 14px;
+  color: green;
+  margin-bottom: 25px;
+}
+
+.deposit-form {
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.deposit-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 15px;
+  display: block;
+  color: #333;
+}
+
+.deposit-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 8px 4px;
+  margin-top: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.deposit-input:focus {
+  border-bottom: 1px solid green;
+}
+
+.deposit-link {
+  font-size: 13px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.deposit-link a {
+  color: #0066ff;
+  text-decoration: none;
+}
+
+.deposit-btn {
+  margin-top: 25px;
+  background: linear-gradient(to right, #c0392b, #e74c3c);
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.deposit-btn:hover {
+  opacity: 0.9;
+}

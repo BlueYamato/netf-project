@@ -1,0 +1,104 @@
+.package-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.package-info h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.package-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.package-card h3 {
+  color: #1976d2;
+  margin: 0 0 4px;
+}
+
+.stars {
+  color: #ff9800;
+  margin: 4px 0;
+}
+
+.desc {
+  font-size: 13px;
+  color: #333;
+  margin: 6px 0 12px;
+}
+
+.package-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+
+.package-card ul li {
+  font-size: 14px;
+  margin: 4px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.withdraw {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.know-more {
+  border: 2px solid red;
+  color: red;
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.know-more:hover {
+  background: red;
+  color: white;
+}
+.package-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  position: sticky;   /* 🔥 makes it stick */
+  top: 0;
+  background: #fff;   /* white background so it looks clean */
+  z-index: 1000;      /* keeps it above cards */
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.package-info-container {
+  padding: 20px;
+  padding-bottom: 200px; /* 🚀 larger space so last card clears navbar */
+}
+
+.package-card {
+  background: #fff;
+  padding: 16px;
+  margin: 16px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}

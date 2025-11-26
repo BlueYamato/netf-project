@@ -1,0 +1,130 @@
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background-color: #fff;     /* White background */
+  color: #d32f2f;             /* Red text */
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+
+  position: sticky;           /* Sticks on scroll */
+  top: 0;                     /* Stick at very top */
+  z-index: 1000;              /* Ensure it stays above content */
+}
+
+.logo {
+  font-size: 18px;
+  color: #d32f2f;
+}
+
+.header-right span {
+  margin-left: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #141414;
+  color: white;
+  padding: 10px 20px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.icon {
+  font-size: 28px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff; /* Putih */
+  color: #e50914; /* Merah khas Netflix */
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #e50914; /* Tulisan merah */
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #e50914; /* Icon merah */
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+  color: #b0060f; /* Warna sedikit gelap saat hover */
+}
+
+.icon {
+  font-size: 28px;
+}
+
